@@ -52,3 +52,4 @@ Representa las solicitudes que hacen los usuarios al sistema.
 
 ---
 
+![diagrama](https://i.imgur.com/Fc9xub6.png)
