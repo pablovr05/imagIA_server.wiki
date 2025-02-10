@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Cuotas de Usuario</h1>
 <p>En este proyecto, las solicitudes de imagen para ser descritas por la inteligencia artificial están sujetas a un sistema de cuotas diarias basado en el tipo de usuario. A continuación, se detallan los límites y opciones de ampliación de cada tipo de cuenta.</p>
 <h2>Tipos de Cuotas</h2>
 
