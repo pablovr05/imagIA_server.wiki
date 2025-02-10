@@ -30,7 +30,7 @@ La base de datos será un componente clave del sistema, responsable de almacenar
 - Historial de imágenes y resultados obtenidos.
 
 Para más información detallada sobre el diseño y la estructura de la base de datos, consulta la documentación oficial en:  
-👉 **[[Esquema de Base de Datos](https://github.com/pablovr05/imagIA_server/wiki/BBDD)](https://github.com/pablovr05/imagIA_server/wiki/BBDD)**
+👉 **[[Esquema de Base de Datos](https://github.com/pablovr05/imagIA_server/wiki/BBDD)]**
 
 ---
 
