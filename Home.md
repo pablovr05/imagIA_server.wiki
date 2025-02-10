@@ -34,6 +34,13 @@ Para más información detallada sobre el diseño y la estructura de la base de 
 
 ---
 
+### **Acceso a Cuotas de Usuario**  
+
+Para conocer las cuotas de uso según el tipo de usuario, consulta la siguiente sección:  
+👉 **[[Cuotas de Usuario](https://github.com/pablovr05/imagIA_server/wiki/Cuotas-de-Usuario)]**
+
+---
+
 ### **Objetivo del Proyecto**
 
 El propósito de **imagIA** es ofrecer una solución integrada que combine accesibilidad móvil y capacidad de procesamiento avanzada mediante IA. Los usuarios finales podrán beneficiarse de un sistema ágil y eficaz, mientras que los administradores tendrán herramientas completas para supervisar y mantener el sistema. 
